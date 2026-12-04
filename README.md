@@ -12,6 +12,8 @@ For Skill customization, changes, or usage questions / 如需调整修改 Skill 
 
 ## Skills
 
+Open the [Skill directory](https://pdben-auto.github.io/#skills) or browse the [online case library](https://pdben-auto.github.io/skillhub-cases/).
+
 | Skill | Use it for | Install |
 | --- | --- | --- |
 | [Amazon Review Intelligence](https://github.com/PDBen-Auto/amazon-review-intelligence-skill) | Collect written Amazon reviews, preserve evidence, export Excel/JSON, and turn VOC themes into product hypotheses. | `npx skills add PDBen-Auto/amazon-review-intelligence-skill --skill amazon-review-scraper` |
@@ -22,6 +24,12 @@ For Skill customization, changes, or usage questions / 如需调整修改 Skill 
 | [Design Patent Search And Design Around](https://github.com/PDBen-Auto/design-patent-design-around-skill) | Pre-screen design-patent and industrial-design risk, explain drawing scope, and create structurally distinct redesign directions. | `npx skills add PDBen-Auto/design-patent-design-around-skill --skill design-patent-search-and-design-around` |
 | [Patent Disclosure Drafting](https://github.com/PDBen-Auto/patent-disclosure-drafting-skill) | Turn product notes, drawings, and images into an evidence-labeled disclosure package for patent counsel review. | `npx skills add PDBen-Auto/patent-disclosure-drafting-skill --skill patent-disclosure-drafting` |
 | [Amazon Product Decision Gateway](https://github.com/PDBen-Auto/amazon-product-decision-suite) | Validate a sanitized evidence bundle and hand it to a separately hosted private stage-gate decision engine. | `npx skills add PDBen-Auto/amazon-product-decision-suite --skill amazon-product-decision-gateway` |
+| [Amazon Product Research to Design](https://github.com/PDBen-Auto/amazon-product-research-to-design) | Turn market evidence into opportunity scoring, concept sketches, and a validation plan. | [Repository guide](https://github.com/PDBen-Auto/amazon-product-research-to-design#readme) · [Example · EN](https://pdben-auto.github.io/amazon-product-research-to-design/cable-tray/) · [案例 · 简中](https://pdben-auto.github.io/amazon-product-research-to-design/cable-tray/zh.html) |
+| [Seller Image Brief Free](https://github.com/PDBen-Auto/seller-image-brief-free) | Plan up to three e-commerce product images with FABE messaging and a photography brief. | [Repository guide](https://github.com/PDBen-Auto/seller-image-brief-free#readme) · [上手指南 · 简中](https://pdben-auto.github.io/seller-image-brief-free/first-use/index.html) |
+| [Multi-Channel Media Distribution](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill) | Adapt one approved campaign brief into channel-specific drafts for review. | [Repository guide](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill#readme) · [Example · EN](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [案例 · 简中](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html) |
+| [Vehicle Sales Opportunity](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill) | Compare vehicle categories and periods to identify where accessory research should start. | [Repository guide](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill#readme) · [Example · EN](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [案例 · 简中](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/zh-CN.html) |
+
+**Amazon Product Research specialist modules** · [Product Differentiation R&D](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/tree/main/skills/amazon-product-differentiation-rd) · [Supplier Feasibility](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/tree/main/skills/amazon-supplier-feasibility) · [Unit Economics and Cash Flow](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/tree/main/skills/amazon-unit-economics-cashflow)
 
 ## How the collection fits together
 
