@@ -1,10 +1,10 @@
 # PDBen-Auto Agent Skills
 
-Evidence-driven product research workflows for Amazon FBA teams, product managers, industrial designers, sourcing teams, and cross-border sellers.
+Evidence-driven Agent Skills for cross-border e-commerce, automotive product research, product teams, industrial designers, sourcing teams, and sellers.
 
 This collection connects the work that is usually split across separate tools:
 
-`market discovery -> multi-channel customer evidence -> design/IP risk -> product validation -> supplier and unit-economics decisions`
+`market discovery -> customer evidence -> design/IP risk -> product validation -> supplier and unit-economics decisions`
 
 ## Contact / 联系方式
 
